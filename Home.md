@@ -15,7 +15,7 @@ De geoptimaliseerde interpreter transpiled de code eerst naar een eigen versie v
 Het kan mandlebrot.b draaien in 1.5 seconden.    
 link: https://github.com/JSaurusRex/brainfuck
 
-1D flappy bird (unity C#)    
+1D flappy bird (Unity C#)    
 Ik heb samen met een vriend mee gedaan aan een gamejam om in 2 dagen een spel te maken.
 Het is een zeer simpel spel, zelfs vergeleken met de competitie.    
 link: https://mrmoevie.itch.io/1d-flappy-bird
